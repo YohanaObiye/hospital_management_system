@@ -70,7 +70,6 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/salamlakhan7/hospital_management_system.git
    cd hospital_management_system
    ```
 
@@ -303,23 +302,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👥 Authors
-
-- **Abdul Salam** - *Development* - [GitHub](https://github.com/salamlakhan7)
-
----
-
-## 🙏 Acknowledgments
-
-- Django community for excellent documentation and framework
-- Original project by [faizarajpoot1505](https://github.com/faizarajpoot1505/hospital_management_system)
-- All contributors and testers
-
----
-
 ## 📞 Support
 
-For support, email salamlakhan7@gmail.com or open an issue in the repository.
+For support, open an issue in the repository.
 
 ---
 
